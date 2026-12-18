@@ -411,6 +411,19 @@ section > h2{
 <script>
 /* PROJECTS — add new ones here (newest first) */
 const PROJECTS = [
+    {
+    title: "Conveyor Maintenance Simulator",
+    tagline: "Fix machines when they break, or service them on a schedule?",
+    desc: "A discrete-event simulation of a five-machine warehouse conveyor line. Machines break at random, technicians repair them, and a breakdown starves or blocks the machines around it. It runs both maintenance plans against the exact same breakdowns. Across 100 runs, scheduled service saved about $852K over 12 weeks and raised line availability from 71% to 84%. It only wins when parts wear out, and the cheapest schedule is every 30 hours.",
+    tools: ["JavaScript", "Discrete-event simulation", "Reliability (Weibull)", "Monte Carlo", "Statistics"],
+    date: "Dec 2026",
+    status: "Complete",
+    image: "conveyor-sim.jpg",
+    links: [
+      { label: "Try it live", url: "https://polosgrave-st.github.io/conveyor-maintenance-simulator" },
+      { label: "Code on GitHub", url: "https://github.com/polosgrave-st/conveyor-maintenance-simulator" }
+    ]
+  },
   {
     title: "Warehouse Flow Simulator",
     tagline: "Find the bottleneck in a warehouse line",
